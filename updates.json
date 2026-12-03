@@ -3,9 +3,9 @@
     "supplier-search@bennsbooks.com.au": {
       "updates": [
         {
-          "version": "0.8.4",
-          "update_link": "https://boowoo.github.io/bb-tools-updates/bb-tools-0.8.4.xpi",
-          "update_hash": "sha256:0ddca252427d925dab64095a7f47c26473b334578469b6f08b06b1ca56aedb43",
+          "version": "0.8.5",
+          "update_link": "https://boowooo.github.io/bb-tools-updates/bb-tools-0.8.5.xpi",
+          "update_hash": "sha256:d482191efc7e54d038a7238fb9935cb9e6dfe43e7ae62df6669e8dce46627caf",
           "applications": {
             "gecko": {
               "strict_min_version": "140.0"
