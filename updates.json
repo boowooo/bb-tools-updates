@@ -1,0 +1,18 @@
+{
+  "addons": {
+    "supplier-search@bennsbooks.com.au": {
+      "updates": [
+        {
+          "version": "0.8.4",
+          "update_link": "https://boowoo.github.io/bb-tools-updates/bb-tools-0.8.4.xpi",
+          "update_hash": "sha256:0ddca252427d925dab64095a7f47c26473b334578469b6f08b06b1ca56aedb43",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "140.0"
+            }
+          }
+        }
+      ]
+    }
+  }
+}
