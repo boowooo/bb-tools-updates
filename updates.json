@@ -11,6 +11,16 @@
               "strict_min_version": "140.0"
             }
           }
+        },
+        {
+          "version": "0.8.6",
+          "update_link": "https://boowooo.github.io/bb-tools-updates/bb-tools-0.8.6.xpi",
+          "update_hash": "sha256:70dd08af4e9aebff3f7e902f659f8a5181df34e9f19dad53d2a3efd986e6a178",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "140.0"
+            }
+          }
         }
       ]
     }
